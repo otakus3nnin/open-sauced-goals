@@ -1,7 +1,7 @@
 [
   {
     "full_name": "benx421/backend-engineer-path",
-    "stargazers_count": 623,
+    "stargazers_count": 625,
     "open_issues_count": 0,
     "forks_count": 109
   },
@@ -27,31 +27,31 @@
     "full_name": "dzyim/ilya-sutskever-recommended-reading",
     "stargazers_count": 1983,
     "open_issues_count": 3,
-    "forks_count": 205
+    "forks_count": 206
   },
   {
     "full_name": "Mathics3/mathics-core",
     "stargazers_count": 1236,
-    "open_issues_count": 117,
+    "open_issues_count": 118,
     "forks_count": 75
   },
   {
     "full_name": "llSourcell/learn_math_fast",
-    "stargazers_count": 3291,
+    "stargazers_count": 3292,
     "open_issues_count": 3,
     "forks_count": 595
   },
   {
     "full_name": "ossu/math",
-    "stargazers_count": 9420,
+    "stargazers_count": 9430,
     "open_issues_count": 11,
-    "forks_count": 851
+    "forks_count": 852
   },
   {
     "full_name": "enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better",
-    "stargazers_count": 1942,
+    "stargazers_count": 1941,
     "open_issues_count": 3,
-    "forks_count": 155
+    "forks_count": 154
   },
   {
     "full_name": "jaredLunde/masonic",
@@ -67,45 +67,45 @@
   },
   {
     "full_name": "systemdesign42/system-design-academy",
-    "stargazers_count": 30023,
+    "stargazers_count": 30035,
     "open_issues_count": 0,
-    "forks_count": 3931
+    "forks_count": 3932
   },
   {
     "full_name": "FFmpeg/asm-lessons",
-    "stargazers_count": 12208,
+    "stargazers_count": 12209,
     "open_issues_count": 24,
-    "forks_count": 408
+    "forks_count": 409
   },
   {
     "full_name": "usememos/memos",
-    "stargazers_count": 64945,
-    "open_issues_count": 96,
-    "forks_count": 5049
+    "stargazers_count": 65035,
+    "open_issues_count": 90,
+    "forks_count": 5056
   },
   {
     "full_name": "onlook-dev/onlook",
-    "stargazers_count": 28223,
-    "open_issues_count": 37,
-    "forks_count": 2232
+    "stargazers_count": 28270,
+    "open_issues_count": 40,
+    "forks_count": 2238
   },
   {
     "full_name": "amilajack/reading",
-    "stargazers_count": 3673,
+    "stargazers_count": 3674,
     "open_issues_count": 7,
     "forks_count": 779
   },
   {
     "full_name": "nilbuild/developer-roadmap",
-    "stargazers_count": 373517,
-    "open_issues_count": 7,
-    "forks_count": 45779
+    "stargazers_count": 373697,
+    "open_issues_count": 4,
+    "forks_count": 45504
   },
   {
     "full_name": "Artoriuz/OSEE",
-    "stargazers_count": 881,
+    "stargazers_count": 882,
     "open_issues_count": 0,
-    "forks_count": 73
+    "forks_count": 74
   },
   {
     "full_name": "basementstudio/basement-laboratory",
@@ -121,27 +121,27 @@
   },
   {
     "full_name": "dawdle-deer/awesome-learn-gamedev",
-    "stargazers_count": 3632,
-    "open_issues_count": 10,
-    "forks_count": 148
+    "stargazers_count": 3640,
+    "open_issues_count": 15,
+    "forks_count": 154
   },
   {
     "full_name": "sindresorhus/awesome-nodejs",
-    "stargazers_count": 67757,
-    "open_issues_count": 24,
-    "forks_count": 6243
+    "stargazers_count": 67788,
+    "open_issues_count": 20,
+    "forks_count": 6245
   },
   {
     "full_name": "lettier/3d-game-shaders-for-beginners",
-    "stargazers_count": 20215,
+    "stargazers_count": 20230,
     "open_issues_count": 18,
-    "forks_count": 1494
+    "forks_count": 1492
   },
   {
     "full_name": "raphamorim/awesome-canvas",
-    "stargazers_count": 1879,
-    "open_issues_count": 39,
-    "forks_count": 202
+    "stargazers_count": 1880,
+    "open_issues_count": 42,
+    "forks_count": 205
   },
   {
     "full_name": "UstymUkhman/vite-plugin-glsl",
@@ -151,32 +151,32 @@
   },
   {
     "full_name": "luruke/aladino",
-    "stargazers_count": 848,
+    "stargazers_count": 849,
     "open_issues_count": 3,
     "forks_count": 29
   },
   {
     "full_name": "leonardomso/33-js-concepts",
-    "stargazers_count": 66534,
+    "stargazers_count": 66531,
     "open_issues_count": 10,
-    "forks_count": 9109
+    "forks_count": 9103
   },
   {
     "full_name": "dypsilon/frontend-dev-bookmarks",
-    "stargazers_count": 48018,
+    "stargazers_count": 48043,
     "open_issues_count": 144,
-    "forks_count": 5143
+    "forks_count": 5144
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 365512,
+    "stargazers_count": 365643,
     "open_issues_count": 29,
-    "forks_count": 85360
+    "forks_count": 85232
   },
   {
     "full_name": "codecrafters-io/build-your-own-x",
-    "stargazers_count": 568072,
-    "open_issues_count": 657,
-    "forks_count": 53062
+    "stargazers_count": 568689,
+    "open_issues_count": 660,
+    "forks_count": 53092
   }
 ]
